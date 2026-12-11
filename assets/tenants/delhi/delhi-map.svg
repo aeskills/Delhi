@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 820" width="760" height="820" role="img" aria-label="Stylized map of Delhi showing school districts across NCT of Delhi">
+  <defs>
+    <linearGradient id="delhiGrad" x1="18%" y1="6%" x2="84%" y2="94%">
+      <stop offset="0%" stop-color="#ff4d4d"/>
+      <stop offset="32%" stop-color="#f43f5e"/>
+      <stop offset="62%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="delhiInnerGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#1e1b4b" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="yamunaRiver" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0.7"/>
+    </linearGradient>
+    <filter id="mapShadow" x="-15%" y="-12%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#4f46e5" flood-opacity="0.26"/>
+    </filter>
+    <filter id="nodeGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="delhiClip">
+      <path d="M352 72 L386 64 L416 74 L444 96 L466 130 L488 158 L516 176 L546 190 L574 224 L594 252 L614 272 L638 294 L646 322 L636 350 L648 378 L644 410 L626 442 L612 466 L622 496 L608 532 L582 558 L592 586 L604 618 L596 648 L572 674 L544 686 L516 696 L486 724 L452 742 L416 746 L388 730 L368 708 L334 696 L306 672 L274 662 L248 640 L214 636 L176 618 L142 590 L118 552 L110 512 L124 472 L138 432 L128 392 L136 350 L158 312 L182 280 L194 242 L222 204 L246 172 L268 136 L296 106 L326 84 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Subtle cartographic grid lines behind map -->
+  <g stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 6" opacity="0.45">
+    <line x1="90" y1="220" x2="670" y2="220"/>
+    <line x1="90" y1="410" x2="670" y2="410"/>
+    <line x1="90" y1="600" x2="670" y2="600"/>
+    <line x1="250" y1="70" x2="250" y2="750"/>
+    <line x1="450" y1="70" x2="450" y2="750"/>
+  </g>
+
+  <!-- Main NCT of Delhi Silhouette -->
+  <g filter="url(#mapShadow)">
+    <path d="M352 72 L386 64 L416 74 L444 96 L466 130 L488 158 L516 176 L546 190 L574 224 L594 252 L614 272 L638 294 L646 322 L636 350 L648 378 L644 410 L626 442 L612 466 L622 496 L608 532 L582 558 L592 586 L604 618 L596 648 L572 674 L544 686 L516 696 L486 724 L452 742 L416 746 L388 730 L368 708 L334 696 L306 672 L274 662 L248 640 L214 636 L176 618 L142 590 L118 552 L110 512 L124 472 L138 432 L128 392 L136 350 L158 312 L182 280 L194 242 L222 204 L246 172 L268 136 L296 106 L326 84 Z"
+          fill="url(#delhiGrad)" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M352 72 L386 64 L416 74 L444 96 L466 130 L488 158 L516 176 L546 190 L574 224 L594 252 L614 272 L638 294 L646 322 L636 350 L648 378 L644 410 L626 442 L612 466 L622 496 L608 532 L582 558 L592 586 L604 618 L596 648 L572 674 L544 686 L516 696 L486 724 L452 742 L416 746 L388 730 L368 708 L334 696 L306 672 L274 662 L248 640 L214 636 L176 618 L142 590 L118 552 L110 512 L124 472 L138 432 L128 392 L136 350 L158 312 L182 280 L194 242 L222 204 L246 172 L268 136 L296 106 L326 84 Z"
+          fill="url(#delhiInnerGlow)"/>
+  </g>
+
+  <!-- Subtle Internal District Lines + Yamuna River clipped to Delhi -->
+  <g clip-path="url(#delhiClip)">
+    <!-- District boundaries -->
+    <g stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.32" fill="none">
+      <path d="M180 280 C280 292, 360 280, 455 268"/>
+      <path d="M135 432 C240 422, 330 415, 420 428 C470 434, 520 418, 566 408"/>
+      <path d="M250 640 C310 570, 365 510, 422 430"/>
+      <path d="M352 72 C368 165, 392 220, 422 276"/>
+      <path d="M368 708 C410 620, 445 555, 495 496"/>
+    </g>
+
+    <!-- Stylized Yamuna River flowing North to South-East -->
+    <path d="M462 118 C476 175, 498 228, 514 278 C532 332, 522 385, 536 440 C548 488, 566 540, 588 610"
+          fill="none" stroke="url(#yamunaRiver)" stroke-width="9" stroke-linecap="round"/>
+    <path d="M462 118 C476 175, 498 228, 514 278 C532 332, 522 385, 536 440 C548 488, 566 540, 588 610"
+          fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.65" stroke-dasharray="10 8" stroke-linecap="round"/>
+
+    <!-- Connected School Network Arcs -->
+    <g stroke="#fde68a" stroke-width="2" stroke-dasharray="4 6" stroke-opacity="0.82" fill="none">
+      <path d="M312 248 Q376 310 434 396"/>
+      <path d="M434 396 Q326 462 242 522"/>
+      <path d="M434 396 Q504 422 574 442"/>
+      <path d="M434 396 Q442 508 456 592"/>
+      <path d="M312 248 Q420 264 532 292"/>
+    </g>
+  </g>
+
+  <!-- Glowing Delhi School Zone Nodes -->
+  <g filter="url(#nodeGlow)">
+    <!-- New Delhi (Central Hub) -->
+    <circle cx="434" cy="396" r="14" fill="#fde047" opacity="0.28"/>
+    <circle cx="434" cy="396" r="7" fill="#fde047" stroke="#ffffff" stroke-width="2.5"/>
+
+    <!-- Rohini / North-West -->
+    <circle cx="312" cy="248" r="5.5" fill="#ffffff" stroke="#eb1000" stroke-width="2"/>
+    <!-- Civil Lines / North -->
+    <circle cx="446" cy="252" r="5" fill="#ffffff" stroke="#eb1000" stroke-width="2"/>
+    <!-- Dwarka / South-West -->
+    <circle cx="242" cy="522" r="5.5" fill="#ffffff" stroke="#5448ff" stroke-width="2"/>
+    <!-- Saket / South -->
+    <circle cx="456" cy="592" r="5.5" fill="#ffffff" stroke="#5448ff" stroke-width="2"/>
+    <!-- Mayur Vihar / East -->
+    <circle cx="574" cy="442" r="5.5" fill="#ffffff" stroke="#5448ff" stroke-width="2"/>
+  </g>
+
+  <!-- Crisp Map Callout Labels -->
+  <g font-family="Inter, Segoe UI, sans-serif" font-weight="800" font-size="13" letter-spacing="0.06em" fill="#ffffff">
+    <text x="452" y="392" opacity="0.96">NEW DELHI</text>
+    <text x="256" y="232" font-size="11.5" opacity="0.9">ROHINI</text>
+    <text x="176" y="544" font-size="11.5" opacity="0.9">DWARKA</text>
+    <text x="470" y="608" font-size="11.5" opacity="0.9">SAKET</text>
+    <text x="530" y="464" font-size="11" opacity="0.88">EAST DELHI</text>
+  </g>
+
+  <!-- Subtle Decorative Sparkles & Mini Compass -->
+  <g fill="#f59e0b" opacity="0.85">
+    <path d="M168 654 L173 642 L178 654 L190 659 L178 664 L173 676 L168 664 L156 659 Z"/>
+  </g>
+  <g fill="#5448ff" opacity="0.55">
+    <circle cx="624" cy="186" r="5"/>
+    <circle cx="644" cy="204" r="3"/>
+  </g>
+  <g transform="translate(154, 720)" stroke="#94a3b8" stroke-width="1.6" fill="none" opacity="0.72">
+    <circle cx="0" cy="0" r="18"/>
+    <path d="M0 -24 L0 24 M-24 0 L24 0"/>
+    <polygon points="0,-16 4,-4 0,-7 -4,-4" fill="#eb1000" stroke="none"/>
+    <text x="0" y="-28" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" font-weight="800" fill="#64748b" stroke="none">N</text>
+  </g>
+</svg>

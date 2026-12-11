@@ -1,0 +1,19 @@
+{
+  "name": "Delhi X Adobe Express for Education",
+  "short_name": "Delhi X Adobe Express",
+  "description": "Empowering Delhi's school students and teachers with next-gen digital creativity: find your Adobe Express login, explore creative activities, train with CPD and download the app.",
+  "start_url": "./#/student",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1E3A8A",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "assets/tenants/delhi/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

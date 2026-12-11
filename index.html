@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Delhi X Adobe Express for Education</title>
+  <meta name="description" content="Empowering Delhi's school students and teachers with next-gen digital creativity: find your Adobe Express login, explore creative activities, train with CPD and download the app.">
+  <meta name="application-name" content="Delhi X Adobe Express for Education">
+  <meta name="apple-mobile-web-app-title" content="Delhi X Adobe Express">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#1E3A8A">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph / Social (dynamically updated from active tenant brand config at runtime) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Delhi X Adobe Express for Education">
+  <meta property="og:site_name" content="Delhi X Adobe Express for Education">
+  <meta property="og:description" content="Empowering Delhi's school students and teachers with next-gen digital creativity: find your Adobe Express login, explore creative activities, train with CPD and download the app.">
+  <meta property="og:image" content="assets/tenants/delhi/og-image.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Delhi X Adobe Express for Education">
+  <meta name="twitter:description" content="Empowering Delhi's school students and teachers with next-gen digital creativity: find your Adobe Express login, explore creative activities, train with CPD and download the app.">
+  <meta name="twitter:image" content="assets/tenants/delhi/og-image.svg">
+
+  <!-- Icons & PWA (dynamically updated from active tenant brand config at runtime) -->
+  <link id="tenant-favicon" rel="icon" href="assets/tenants/delhi/favicon.svg" type="image/svg+xml">
+  <link id="tenant-apple-icon" rel="apple-touch-icon" href="assets/tenants/delhi/favicon.svg">
+  <link id="tenant-manifest" rel="manifest" href="manifest.webmanifest">
+
+  <!--
+    Optional Google Analytics 4 (GA4) placeholder:
+    Set analytics.ga4MeasurementId in your tenant config (/config/tenants/<slug>.js)
+    and the app will inject the privacy-first gtag.js snippet automatically at runtime.
+    If you prefer a static tag for crawlers, uncomment below and replace G-XXXXXXXXXX:
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX', {
+        send_page_view: false,
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false
+      });
+    </script>
+  -->
+
+  <!-- Fonts: Plus Jakarta Sans (headings), Inter (body), & Lora (certificate name italic serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@1,700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/app.css">
+
+  <link rel="modulepreload" href="config/active.js">
+  <link rel="modulepreload" href="js/config-loader.js">
+  <link rel="modulepreload" href="js/router.js">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-section="student">
+  <div class="site-bg" aria-hidden="true"></div>
+
+  <a href="#main-content" class="skip-link" id="skip-link">Skip to main content</a>
+
+  <div id="app-shell" class="app-shell">
+    <div id="header-root"></div>
+
+    <main id="main-content" class="app-main" tabindex="-1">
+      <div id="view-root" class="view-root">
+        <div class="boot-skeleton" aria-hidden="true">
+          <div class="skeleton" style="height:28px;width:180px;margin:0 auto 1rem;border-radius:9999px"></div>
+          <div class="skeleton" style="height:56px;max-width:640px;margin:0 auto 1rem"></div>
+          <div class="skeleton" style="height:20px;max-width:480px;margin:0 auto 2.5rem"></div>
+          <div class="boot-grid">
+            <div class="skeleton" style="height:220px;border-radius:16px"></div>
+            <div class="skeleton" style="height:220px;border-radius:16px"></div>
+            <div class="skeleton" style="height:220px;border-radius:16px"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div id="footer-root"></div>
+    <div id="bottom-nav-root"></div>
+  </div>
+
+  <!-- Mobile drawer and modals mount outside #app-shell so the shell can be marked inert -->
+  <div id="overlay-root"></div>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+  <div id="route-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="noscript">This portal requires JavaScript to run. Please enable JavaScript in your browser settings.</div>
+  </noscript>
+</body>
+</html>

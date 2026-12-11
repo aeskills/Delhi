@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#f1f5f9"/>
+  <rect x="24" y="24" width="592" height="312" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="8 6"/>
+  <circle cx="320" cy="154" r="34" fill="#e0e7ff"/>
+  <path d="M306 162 L316 150 L324 158 L332 146 L342 162 Z" fill="#5448ff"/>
+  <text x="320" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#475569">Portal Preview Thumbnail</text>
+</svg>

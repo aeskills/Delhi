@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sch-01",
+    "name": "Sample Government High School, Central Town",
+    "district": "Central District",
+    "town": "Central Town",
+    "code": "SCH01",
+    "classes": [
+      { "id": "sch-01-6a", "label": "Class 6 - A", "grade": "6", "section": "A", "studentCount": 8 },
+      { "id": "sch-01-7a", "label": "Class 7 - A", "grade": "7", "section": "A", "studentCount": 8 },
+      { "id": "sch-01-8a", "label": "Class 8 - A", "grade": "8", "section": "A", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "sch-02",
+    "name": "Riverside Public Academy, Lakeview",
+    "district": "North District",
+    "town": "Lakeview",
+    "code": "SCH02",
+    "classes": [
+      { "id": "sch-02-6b", "label": "Class 6 - B", "grade": "6", "section": "B", "studentCount": 8 },
+      { "id": "sch-02-7b", "label": "Class 7 - B", "grade": "7", "section": "B", "studentCount": 8 },
+      { "id": "sch-02-9a", "label": "Class 9 - A", "grade": "9", "section": "A", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "sch-03",
+    "name": "Sunrise Model Secondary School, Greenfield",
+    "district": "Central District",
+    "town": "Greenfield",
+    "code": "SCH03",
+    "classes": [
+      { "id": "sch-03-7a", "label": "Class 7 - A", "grade": "7", "section": "A", "studentCount": 8 },
+      { "id": "sch-03-8b", "label": "Class 8 - B", "grade": "8", "section": "B", "studentCount": 8 },
+      { "id": "sch-03-10a", "label": "Class 10 - A", "grade": "10", "section": "A", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "sch-04",
+    "name": "Valley View Senior School, Hillcrest",
+    "district": "South District",
+    "town": "Hillcrest",
+    "code": "SCH04",
+    "classes": [
+      { "id": "sch-04-6a", "label": "Class 6 - A", "grade": "6", "section": "A", "studentCount": 8 },
+      { "id": "sch-04-8a", "label": "Class 8 - A", "grade": "8", "section": "A", "studentCount": 8 },
+      { "id": "sch-04-9b", "label": "Class 9 - B", "grade": "9", "section": "B", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "sch-05",
+    "name": "Oakwood Vidyalaya, Eastside",
+    "district": "East District",
+    "town": "Eastside",
+    "code": "SCH05",
+    "classes": [
+      { "id": "sch-05-7a", "label": "Class 7 - A", "grade": "7", "section": "A", "studentCount": 8 },
+      { "id": "sch-05-9a", "label": "Class 9 - A", "grade": "9", "section": "A", "studentCount": 8 },
+      { "id": "sch-05-10b", "label": "Class 10 - B", "grade": "10", "section": "B", "studentCount": 8 }
+    ]
+  }
+]

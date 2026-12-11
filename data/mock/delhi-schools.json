@@ -1,0 +1,98 @@
+[
+  {
+    "id": "dl-01",
+    "name": "Rajkiya Pratibha Vikas Vidyalaya (RPVV), Civil Lines",
+    "district": "North Delhi",
+    "town": "Civil Lines",
+    "code": "DL120701",
+    "classes": [
+      { "id": "dl-01-6a", "label": "Class 6 - A", "grade": "6", "section": "A", "studentCount": 8 },
+      { "id": "dl-01-8a", "label": "Class 8 - A", "grade": "8", "section": "A", "studentCount": 8 },
+      { "id": "dl-01-10a", "label": "Class 10 - A", "grade": "10", "section": "A", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "dl-02",
+    "name": "Sarvodaya Bal Vidyalaya (SBV), Rouse Avenue",
+    "district": "Central Delhi",
+    "town": "ITO",
+    "code": "DL212702",
+    "classes": [
+      { "id": "dl-02-6b", "label": "Class 6 - B", "grade": "6", "section": "B", "studentCount": 8 },
+      { "id": "dl-02-7a", "label": "Class 7 - A", "grade": "7", "section": "A", "studentCount": 8 },
+      { "id": "dl-02-9a", "label": "Class 9 - A", "grade": "9", "section": "A", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "dl-03",
+    "name": "Sarvodaya Kanya Vidyalaya (SKV), Saket",
+    "district": "South Delhi",
+    "town": "Saket",
+    "code": "DL192303",
+    "classes": [
+      { "id": "dl-03-7a", "label": "Class 7 - A", "grade": "7", "section": "A", "studentCount": 8 },
+      { "id": "dl-03-8b", "label": "Class 8 - B", "grade": "8", "section": "B", "studentCount": 8 },
+      { "id": "dl-03-10a", "label": "Class 10 - A", "grade": "10", "section": "A", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "dl-04",
+    "name": "School of Specialised Excellence (SoSE), Rohini Sector 11",
+    "district": "North West Delhi",
+    "town": "Rohini",
+    "code": "DL141304",
+    "classes": [
+      { "id": "dl-04-9a", "label": "Class 9 - A", "grade": "9", "section": "A", "studentCount": 8 },
+      { "id": "dl-04-9b", "label": "Class 9 - B", "grade": "9", "section": "B", "studentCount": 8 },
+      { "id": "dl-04-10a", "label": "Class 10 - A", "grade": "10", "section": "A", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "dl-05",
+    "name": "Government Co-Ed Sarvodaya Vidyalaya, Dwarka Sector 6",
+    "district": "South West Delhi",
+    "town": "Dwarka",
+    "code": "DL182105",
+    "classes": [
+      { "id": "dl-05-6a", "label": "Class 6 - A", "grade": "6", "section": "A", "studentCount": 8 },
+      { "id": "dl-05-7b", "label": "Class 7 - B", "grade": "7", "section": "B", "studentCount": 8 },
+      { "id": "dl-05-8a", "label": "Class 8 - A", "grade": "8", "section": "A", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "dl-06",
+    "name": "Rajkiya Sarvodaya Kanya Vidyalaya, Mayur Vihar Phase 1",
+    "district": "East Delhi",
+    "town": "Mayur Vihar",
+    "code": "DL100206",
+    "classes": [
+      { "id": "dl-06-6a", "label": "Class 6 - A", "grade": "6", "section": "A", "studentCount": 8 },
+      { "id": "dl-06-8a", "label": "Class 8 - A", "grade": "8", "section": "A", "studentCount": 8 },
+      { "id": "dl-06-9b", "label": "Class 9 - B", "grade": "9", "section": "B", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "dl-07",
+    "name": "Government Boys Senior Secondary School, Janakpuri",
+    "district": "West Delhi",
+    "town": "Janakpuri",
+    "code": "DL161807",
+    "classes": [
+      { "id": "dl-07-7a", "label": "Class 7 - A", "grade": "7", "section": "A", "studentCount": 8 },
+      { "id": "dl-07-8a", "label": "Class 8 - A", "grade": "8", "section": "A", "studentCount": 8 },
+      { "id": "dl-07-10b", "label": "Class 10 - B", "grade": "10", "section": "B", "studentCount": 8 }
+    ]
+  },
+  {
+    "id": "dl-08",
+    "name": "Atal Adarsh Bal Vidyalaya, Mandir Marg",
+    "district": "New Delhi",
+    "town": "Connaught Place",
+    "code": "DL202608",
+    "classes": [
+      { "id": "dl-08-6a", "label": "Class 6 - A", "grade": "6", "section": "A", "studentCount": 8 },
+      { "id": "dl-08-7a", "label": "Class 7 - A", "grade": "7", "section": "A", "studentCount": 8 },
+      { "id": "dl-08-9a", "label": "Class 9 - A", "grade": "9", "section": "A", "studentCount": 8 }
+    ]
+  }
+]

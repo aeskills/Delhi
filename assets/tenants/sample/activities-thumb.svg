@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bgA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5f5"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="btnA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eb1000"/>
+      <stop offset="100%" stop-color="#c40d00"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bgA)"/>
+  <circle cx="560" cy="70" r="110" fill="#5448ff" opacity="0.1"/>
+  <circle cx="80" cy="300" r="120" fill="#eb1000" opacity="0.08"/>
+  <!-- Browser frame -->
+  <rect x="34" y="28" width="572" height="304" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="34" y="28" width="572" height="38" rx="18" fill="#f8fafc"/>
+  <rect x="34" y="52" width="572" height="14" fill="#f8fafc"/>
+  <circle cx="58" cy="47" r="5" fill="#ef4444"/>
+  <circle cx="76" cy="47" r="5" fill="#f59e0b"/>
+  <circle cx="94" cy="47" r="5" fill="#10b981"/>
+  <rect x="140" y="39" width="240" height="16" rx="8" fill="#e2e8f0"/>
+  <!-- Content preview -->
+  <rect x="64" y="88" width="150" height="24" rx="12" fill="#e0e7ff"/>
+  <text x="139" y="104" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#3730a3">WEEKLY ACTIVITIES</text>
+  <text x="64" y="142" font-family="Inter, sans-serif" font-size="20" font-weight="900" fill="#0f172a">Activity Implementation</text>
+  <text x="64" y="168" font-family="Inter, sans-serif" font-size="20" font-weight="900" fill="#eb1000">Creative Tracks</text>
+  <rect x="64" y="192" width="250" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="64" y="210" width="210" height="10" rx="5" fill="#e2e8f0"/>
+  <rect x="64" y="242" width="156" height="38" rx="19" fill="url(#btnA)"/>
+  <text x="142" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Start Creating →</text>
+  <!-- Right visual cards -->
+  <rect x="366" y="92" width="212" height="96" rx="14" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.5"/>
+  <rect x="382" y="108" width="60" height="64" rx="10" fill="#5448ff"/>
+  <circle cx="412" cy="140" r="14" fill="#ffffff" opacity="0.9"/>
+  <rect x="456" y="114" width="104" height="12" rx="6" fill="#3730a3" opacity="0.75"/>
+  <rect x="456" y="134" width="84" height="9" rx="4.5" fill="#818cf8"/>
+  <rect x="456" y="152" width="96" height="9" rx="4.5" fill="#a5b4fc"/>
+  <rect x="366" y="204" width="100" height="96" rx="14" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+  <circle cx="416" cy="242" r="20" fill="#eb1000"/>
+  <rect x="386" y="274" width="60" height="9" rx="4.5" fill="#f87171"/>
+  <rect x="478" y="204" width="100" height="96" rx="14" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.5"/>
+  <circle cx="528" cy="242" r="20" fill="#0284c7"/>
+  <rect x="498" y="274" width="60" height="9" rx="4.5" fill="#38bdf8"/>
+</svg>

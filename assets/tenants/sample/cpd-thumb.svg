@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <linearGradient id="bgC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="badgeC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5448ff"/>
+      <stop offset="100%" stop-color="#3b28cc"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bgC)"/>
+  <circle cx="530" cy="180" r="145" fill="#5448ff" opacity="0.08"/>
+  <rect x="30" y="26" width="580" height="308" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="58" y="54" width="54" height="24" rx="12" fill="#eb1000"/>
+  <text x="85" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="800" fill="#ffffff">CPD</text>
+  <rect x="448" y="54" width="134" height="24" rx="12" fill="#e0e7ff"/>
+  <text x="515" y="70" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#3730a3">SELF-PACED</text>
+  <text x="58" y="122" font-family="Inter, sans-serif" font-size="24" font-weight="900" fill="#0f172a">Elevate your teaching</text>
+  <text x="58" y="152" font-family="Inter, sans-serif" font-size="24" font-weight="900" fill="#eb1000">with certified CPD</text>
+  <rect x="58" y="176" width="276" height="10" rx="5" fill="#cbd5e1"/>
+  <rect x="58" y="194" width="248" height="10" rx="5" fill="#e2e8f0"/>
+  <rect x="58" y="212" width="218" height="10" rx="5" fill="#e2e8f0"/>
+  <!-- Feature chips -->
+  <rect x="58" y="246" width="146" height="28" rx="14" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="131" y="264" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#3730a3">Digital Pedagogy</text>
+  <rect x="214" y="246" width="144" height="28" rx="14" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="286" y="264" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#b91c1c">CPD Certificate</text>
+  <!-- Right certificate emblem -->
+  <circle cx="484" cy="186" r="88" fill="#eef2ff" stroke="#c7d2fe" stroke-width="2"/>
+  <rect x="434" y="140" width="100" height="86" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="448" y="156" width="72" height="10" rx="5" fill="url(#badgeC)"/>
+  <rect x="448" y="174" width="56" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="448" y="188" width="64" height="8" rx="4" fill="#e2e8f0"/>
+  <circle cx="514" cy="210" r="16" fill="#eb1000"/>
+  <path d="M508 210 L512 214 L521 205" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

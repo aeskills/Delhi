@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="dlOgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="dlBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eb1000"/>
+      <stop offset="50%" stop-color="#5448ff"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="dlIcon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eb1000"/>
+      <stop offset="100%" stop-color="#b30b00"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#dlOgBg)"/>
+  <rect width="1200" height="12" fill="url(#dlBar)"/>
+  <circle cx="1040" cy="150" r="180" fill="#5448ff" opacity="0.08"/>
+  <circle cx="160" cy="520" r="200" fill="#eb1000" opacity="0.06"/>
+  <rect x="96" y="124" width="84" height="84" rx="20" fill="url(#dlIcon)"/>
+  <path d="M117 183 L132 148 L141 148 L156 183 L147.5 183 L144.3 175 L128.7 175 L125.5 183 Z M131.2 168 L141.8 168 L136.5 155.5 Z" fill="#ffffff"/>
+  <text x="96" y="294" font-family="Inter, Segoe UI, sans-serif" font-size="58" font-weight="900" fill="#0f172a">Delhi <tspan fill="#eb1000">X</tspan> Adobe Express</text>
+  <text x="96" y="360" font-family="Inter, Segoe UI, sans-serif" font-size="48" font-weight="800" fill="#334155">for Education</text>
+  <text x="96" y="430" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="500" fill="#475569">Empowering Delhi school students &amp; teachers with next-gen digital creativity.</text>
+  <rect x="96" y="486" width="248" height="52" rx="26" fill="#eb1000"/>
+  <text x="220" y="519" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Explore Delhi Portal →</text>
+</svg>
