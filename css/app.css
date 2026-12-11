@@ -2800,13 +2800,14 @@
     padding: 2rem 1.25rem;
     margin-bottom: 1.75rem;
   }
-  /* Mobile Hero: Full vibrant banner artwork on top + crisp text & CTAs below */
+  /* Mobile Hero: Centered badge/title/tagline/pill CTA on top + rounded inset Delhi banner below */
   .hero-split-banner {
     background-image: none;
-    background-color: var(--color-surface);
-    padding: 0;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+    padding: 1.65rem 1.15rem 1.15rem;
     min-height: 0;
     margin-bottom: 1.5rem;
+    border-radius: 16px;
     display: block;
   }
   .hero-split-banner::after {
@@ -2815,18 +2816,67 @@
   .hero-split-container {
     display: flex;
     flex-direction: column;
-    gap: 0;
+    align-items: center;
+    gap: 1.35rem;
+  }
+  .hero-split-banner .hero-text-col {
+    padding: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .hero-badge-row {
+    justify-content: center;
+    margin-bottom: 0.65rem;
+  }
+  .hero-split-title {
+    font-size: clamp(1.65rem, 6.8vw, 2.05rem);
+    line-height: 1.18;
+    max-width: 16ch;
+    margin: 0.15rem auto 0.65rem;
+    text-align: center;
+  }
+  .hero-tagline {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    max-width: 31ch;
+    margin: 0 auto 1.2rem;
+    text-align: center;
+    color: var(--color-text-secondary);
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.65rem;
+    width: 100%;
+    max-width: 320px;
+  }
+  .hero-action-btn {
+    flex: 1 1 132px;
+    min-height: 48px;
+    padding: 0.72rem 1.25rem;
+    font-size: 0.94rem;
+    border-radius: var(--radius-full);
+  }
+  .hero-bottom-link-row {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
   }
   .hero-split-banner .hero-map-col {
     display: block;
-    order: -1;
     width: 100%;
     min-height: 0;
     padding: 0;
     gap: 0;
+    border-radius: 14px;
     overflow: hidden;
     background: var(--color-bg-main);
-    border-bottom: 1px solid var(--color-border);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
   }
   .hero-split-banner .hero-map-glow,
   .hero-split-banner .beacon-pulse,
@@ -2837,7 +2887,7 @@
   .hero-split-banner .hero-map-frame {
     width: 100%;
     height: auto;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 10.5;
     animation: none;
   }
   .hero-split-banner .hero-map-img {
@@ -2846,33 +2896,6 @@
     object-fit: cover;
     object-position: right center;
     filter: none;
-  }
-  .hero-split-banner .hero-text-col {
-    padding: 1.25rem 1.15rem 1.4rem;
-  }
-  .hero-split-title {
-    font-size: clamp(1.55rem, 6.4vw, 1.95rem);
-    max-width: none;
-    margin: 0.2rem 0 0.55rem;
-  }
-  .hero-tagline {
-    font-size: 0.94rem;
-    line-height: 1.55;
-    margin-bottom: 1.1rem;
-  }
-  .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem;
-    width: 100%;
-  }
-  .hero-action-btn {
-    flex: 1 1 132px;
-    padding: 0.65rem 1rem;
-    font-size: 0.88rem;
-  }
-  .hero-bottom-link-row {
-    margin-top: 0.9rem;
   }
   .hero-sparkle { opacity: 0.3; }
   .hero-title {
