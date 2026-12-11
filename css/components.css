@@ -1207,6 +1207,28 @@
 }
 
 @media (max-width: 540px) {
+  .hero-badge,
+  .top-hero-badge {
+    font-size: 0.72rem;
+    padding: 0.3rem 0.72rem;
+    white-space: normal;
+    text-align: center;
+  }
+  .video-poster-play {
+    width: 54px;
+    height: 54px;
+  }
+  .video-poster-play svg {
+    width: 22px;
+    height: 22px;
+  }
+  .featured-cta {
+    width: 100%;
+    justify-content: center;
+  }
+  .modal-overlay {
+    padding: 0.75rem;
+  }
   .app-download-card {
     padding: 1.25rem 1rem;
   }

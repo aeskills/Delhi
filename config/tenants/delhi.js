@@ -12,7 +12,7 @@ export default {
     appName: 'Delhi X Adobe Express for Education',
     shortName: 'Delhi X Adobe Express',
     regionName: 'Delhi',
-    tagline: 'Empowering Delhi’s school students and teachers with next-gen digital creativity.',
+    tagline: 'Empowering Delhi’s academic community with next-gen digital creativity.',
     logo: 'assets/tenants/delhi/logo.svg',
     logoLabel: 'Delhi X Adobe Express for Education Logo',
     hideNavbarLogo: true,
@@ -88,7 +88,7 @@ export default {
     home: {
       badge: '🎓 For Delhi Students',
       title: 'Delhi X Adobe Express for Education',
-      subtitle: 'Empowering Delhi’s school students with next-gen digital creativity. Watch how to log in, complete creative activities, and build posters, videos, and presentations.',
+      subtitle: 'Empowering Delhi’s academic community with next-gen digital creativity.',
       hideLoginCta: true,
       primaryCtaLabel: 'Student Activities',
       secondaryCtaLabel: 'Student Activities',
@@ -391,7 +391,7 @@ export default {
     home: {
       badge: '👩‍🏫 For Delhi Educators',
       title: 'Delhi X Adobe Express for Education',
-      subtitle: 'Empowering Delhi’s school teachers to bring creative learning, classroom-safe AI, and certified CPD training into every classroom across NCT of Delhi.',
+      subtitle: 'Empowering Delhi’s academic community with next-gen digital creativity.',
       showBottomLink: false,
       bannerActions: [
         {
