@@ -238,6 +238,7 @@ export function openCertificateModal({
   grade,
   section,
   certCfg = {},
+  onDownloaded,
 } = {}) {
   trackEvent('certificate_generated', { grade: grade || '' });
 
@@ -258,6 +259,7 @@ export function openCertificateModal({
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '') || 'student';
 
+  let downloadNotified = false;
   const onDownload = () => {
     try {
       const link = document.createElement('a');
@@ -268,6 +270,10 @@ export function openCertificateModal({
       link.remove();
       showToast('Certificate downloaded!', { type: 'success' });
       trackEvent('certificate_downloaded', { grade: grade || '' });
+      if (!downloadNotified && typeof onDownloaded === 'function') {
+        downloadNotified = true;
+        Promise.resolve(onDownloaded()).catch(() => {});
+      }
     } catch {
       showToast('Could not download certificate. Please try again.', { type: 'error' });
     }

@@ -46,9 +46,9 @@ async function initApp() {
   const router = new Router({
     rootEl: viewRoot,
     config,
-    onRouteChange: ({ path, section, pageTitle, anchor }) => {
+    onRouteChange: ({ path, matchedPath, section, pageTitle, anchor }) => {
       navbar.update({ path, section, anchor });
-      trackPageView({ path, title: document.title || pageTitle, section });
+      trackPageView({ path: matchedPath || path, title: document.title || pageTitle, section });
     },
   });
 

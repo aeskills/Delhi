@@ -30,23 +30,19 @@
   <link id="tenant-apple-icon" rel="apple-touch-icon" href="assets/tenants/delhi/favicon.svg">
   <link id="tenant-manifest" rel="manifest" href="manifest.webmanifest">
 
-  <!--
-    Optional Google Analytics 4 (GA4) placeholder:
-    Set analytics.ga4MeasurementId in your tenant config (/config/tenants/<slug>.js)
-    and the app will inject the privacy-first gtag.js snippet automatically at runtime.
-    If you prefer a static tag for crawlers, uncomment below and replace G-XXXXXXXXXX:
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX', {
-        send_page_view: false,
-        allow_google_signals: false,
-        allow_ad_personalization_signals: false
-      });
-    </script>
-  -->
+  <!-- Google Analytics 4 (GA4) — Privacy-first K-12 configuration -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-8SQ4WVSFSL" data-ga4-id="G-8SQ4WVSFSL" data-ga4-configured="true"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-8SQ4WVSFSL', {
+      send_page_view: false,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      transport_type: 'beacon'
+    });
+  </script>
 
   <!-- Fonts: Plus Jakarta Sans (headings), Inter (body), & Lora (certificate name italic serif) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">

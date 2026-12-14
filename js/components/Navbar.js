@@ -37,7 +37,10 @@ export function SectionSwitch({ config, className = '', current = 'student', onS
       href: `#/${sec}`,
       'data-section-link': sec,
       'aria-current': sec === current ? 'true' : null,
-      onClick: () => onSelect?.(sec),
+      onClick: () => {
+        trackEvent('section_switch', { target_section: sec });
+        onSelect?.(sec);
+      },
     },
     icon(sec === 'student' ? 'users' : 'presentation', { size: 16 }),
     secCfg.label);

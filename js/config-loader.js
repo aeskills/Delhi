@@ -278,7 +278,7 @@ export async function loadTenantConfig() {
   applyThemeOverrides(merged.theme);
   syncHeadMeta(merged);
   initI18n(merged.i18n);
-  initAnalytics(merged.analytics?.ga4MeasurementId);
+  initAnalytics(merged.analytics?.ga4MeasurementId, { tenant: resolvedSlug });
 
   return merged;
 }

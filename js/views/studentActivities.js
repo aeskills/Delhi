@@ -6,6 +6,7 @@ import { openModal } from '../components/Modal.js';
 import { openVideoModal } from '../components/VideoPlayer.js';
 import { openCertificateModal } from '../components/CertificateModal.js';
 import { ContentCard, FeaturedContentCard } from '../components/ContentCard.js';
+import { submitActivityResponse, markCertificateDownloaded } from '../services/activitySubmissionService.js';
 import { trackEvent } from '../utils/analytics.js';
 
 const DEFAULT_ALLOWED_LINK_PREFIXES = [
@@ -279,6 +280,15 @@ function renderActivitiesProgram(config, standalone) {
   const linkControls = new Map();
   const progressText = h('span', { class: 'cert-progress-text', 'aria-live': 'polite' });
   const validationAlert = h('div', { class: 'flow-message is-error act-validation-alert', role: 'alert', hidden: true });
+  const certBtnLabel = program.certificate?.buttonLabel || 'Get Certificate';
+  const getCertBtn = h('button', {
+    type: 'button',
+    class: 'btn btn-accent btn-lg get-cert-btn',
+    onClick: () => handleGetCertificate(),
+  },
+  icon('award', { size: 19 }),
+  h('span', null, certBtnLabel));
+  let isSubmittingForm = false;
 
   function clearValidationError() {
     validationAlert.hidden = true;
@@ -529,13 +539,7 @@ function renderActivitiesProgram(config, standalone) {
           validationAlert,
           h('div', { class: 'activity-cert-row' },
             progressText,
-            h('button', {
-              type: 'button',
-              class: 'btn btn-accent btn-lg get-cert-btn',
-              onClick: handleGetCertificate,
-            },
-            icon('award', { size: 19 }),
-            h('span', null, program.certificate?.buttonLabel || 'Get Certificate'))))
+            getCertBtn))
       : null;
 
     return h('article', { class: 'activity-card', id: `card-${act.id}` },
@@ -597,7 +601,8 @@ function renderActivitiesProgram(config, standalone) {
     updateProgress();
   }
 
-  function handleGetCertificate() {
+  async function handleGetCertificate() {
+    if (isSubmittingForm) return;
     clearValidationError();
     if (!state.name.trim()) {
       showValidation('Please enter your full name in Student Details before generating your certificate.', nameInput);
@@ -628,12 +633,64 @@ function renderActivitiesProgram(config, standalone) {
       }
     }
 
-    const certificateDetails = {
+    const submissionPayload = {
       studentName: state.name.trim(),
       schoolName: state.school.trim(),
       grade: state.grade.trim(),
       section: state.section.trim(),
+      activity1Link: String(state.links[activities[0]?.id] || '').trim(),
+      activity2Link: String(state.links[activities[1]?.id] || '').trim(),
+      activity3Link: String(state.links[activities[2]?.id] || '').trim(),
+      agreedForCertificate: true,
+      certificateDownloaded: false,
+    };
+
+    const endpoint = String(program.submissionEndpoint || '').trim();
+    let sheetRowNumber = null;
+    let savedToSheet = false;
+
+    if (endpoint) {
+      isSubmittingForm = true;
+      getCertBtn.disabled = true;
+      getCertBtn.replaceChildren(
+        icon('loader', { size: 18, cls: 'is-spinning' }),
+        h('span', null, 'Saving submission…'),
+      );
+      try {
+        const res = await submitActivityResponse(endpoint, submissionPayload);
+        savedToSheet = Boolean(res?.ok);
+        sheetRowNumber = res?.rowNumber || null;
+      } catch {
+        savedToSheet = false;
+      } finally {
+        isSubmittingForm = false;
+        getCertBtn.disabled = false;
+        getCertBtn.replaceChildren(
+          icon('award', { size: 19 }),
+          h('span', null, certBtnLabel),
+        );
+      }
+    }
+
+    trackEvent('activity_form_submitted', {
+      grade: submissionPayload.grade,
+      saved_to_sheet: savedToSheet ? 'yes' : (endpoint ? 'fallback' : 'not_configured'),
+    });
+
+    const certificateDetails = {
+      studentName: submissionPayload.studentName,
+      schoolName: submissionPayload.schoolName,
+      grade: submissionPayload.grade,
+      section: submissionPayload.section,
       certCfg: program.certificate || {},
+      onDownloaded: endpoint
+        ? () => markCertificateDownloaded(endpoint, {
+            rowNumber: sheetRowNumber,
+            studentName: submissionPayload.studentName,
+            schoolName: submissionPayload.schoolName,
+            activity1Link: submissionPayload.activity1Link,
+          })
+        : null,
     };
 
     // Reset all fields and clear stored draft immediately so the form is ready for the next student

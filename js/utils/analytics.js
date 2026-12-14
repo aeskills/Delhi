@@ -5,6 +5,7 @@
  */
 
 let activeMeasurementId = '';
+let activeTenantSlug = '';
 let lastTrackedPath = null;
 
 function cleanParams(params = {}) {
@@ -15,15 +16,19 @@ function cleanParams(params = {}) {
   return out;
 }
 
-export function initAnalytics(measurementId) {
+export function initAnalytics(measurementId, { tenant = '' } = {}) {
   const id = String(measurementId || '').trim();
+  activeTenantSlug = String(tenant || '').trim();
   if (!id || !/^G-[A-Z0-9]+$/i.test(id)) {
     activeMeasurementId = '';
     return;
   }
   activeMeasurementId = id;
 
-  if (!document.querySelector(`script[data-ga4-id="${id}"]`)) {
+  const existingScript = document.querySelector(`script[data-ga4-id="${id}"]`)
+    || document.querySelector(`script[src*="googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}"]`);
+
+  if (!existingScript) {
     const script = document.createElement('script');
     script.async = true;
     script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`;
@@ -37,12 +42,16 @@ export function initAnalytics(measurementId) {
       window.dataLayer.push(arguments);
     };
   }
-  window.gtag('js', new Date());
-  window.gtag('config', id, {
-    send_page_view: false,
-    allow_google_signals: false,
-    allow_ad_personalization_signals: false,
-  });
+
+  if (existingScript?.dataset?.ga4Configured !== 'true') {
+    window.gtag('js', new Date());
+    window.gtag('config', id, {
+      send_page_view: false,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      transport_type: 'beacon',
+    });
+  }
 }
 
 export function trackPageView({ path, title, section } = {}) {
@@ -57,6 +66,7 @@ export function trackPageView({ path, title, section } = {}) {
       page_title: title || document.title,
       page_location: window.location.href,
       portal_section: section,
+      tenant_slug: activeTenantSlug,
     }));
   } catch {
     // Never interrupt user experience
@@ -68,6 +78,7 @@ export function trackEvent(eventName, params = {}) {
   try {
     window.gtag('event', eventName, cleanParams({
       send_to: activeMeasurementId,
+      tenant_slug: activeTenantSlug,
       ...params,
     }));
   } catch {
