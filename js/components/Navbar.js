@@ -67,6 +67,10 @@ export function Navbar(config) {
     href: `#/${activeSection}`,
     'aria-label': `${appName}, home`,
     onClick: (e) => {
+      if (document.body.classList.contains('is-credentials-page')) {
+        e.preventDefault();
+        return;
+      }
       const hero = document.getElementById(`${activeSection}-hero`);
       if (hero) {
         e.preventDefault();
@@ -400,6 +404,23 @@ export function Navbar(config) {
 
   function update({ path, section, anchor }) {
     activePath = path || activePath;
+    const isDedicatedCreds = activePath === '/getCredentials';
+    document.body.classList.toggle('is-credentials-page', isDedicatedCreds);
+
+    if (isDedicatedCreds) {
+      closeDrawer({ restoreFocus: false });
+      if (observer) {
+        observer.disconnect();
+        observer = null;
+      }
+      brandLink.removeAttribute('href');
+      brandLink.setAttribute('aria-disabled', 'true');
+      brandLink.setAttribute('aria-label', appName);
+      brandLink.tabIndex = -1;
+      document.body.dataset.section = 'credentials';
+      return;
+    }
+
     const nextSection = section && enabledSections.includes(section) ? section : activeSection;
     if (nextSection !== activeSection) {
       activeSection = nextSection;
@@ -407,6 +428,10 @@ export function Navbar(config) {
     } else {
       syncActiveAttributes();
     }
+    brandLink.setAttribute('href', `#/${activeSection}`);
+    brandLink.removeAttribute('aria-disabled');
+    brandLink.setAttribute('aria-label', `${appName}, home`);
+    brandLink.removeAttribute('tabindex');
     if (anchor) highlightSectionId(anchor);
     document.body.dataset.section = activeSection;
     setTimeout(setupScrollSpy, 280);

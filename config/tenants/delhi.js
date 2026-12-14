@@ -564,6 +564,37 @@ export default {
     educator: [],
   },
 
+  credentialsPortal: {
+    enabled: true,
+    pageTitle: 'Get Credentials',
+    regionLabel: 'Delhi',
+    indexUrl: 'data/tenants/delhi/credentials-index.json',
+    dividerLabel: 'FOR EDUCATORS',
+    privacyNote: 'For authorized CM SHRI Delhi school educators only. Keep your Teacher ID, password, and student downloads secure.',
+    studentSection: {
+      titlePrefix: 'Student ',
+      titleAccent: 'Credentials',
+      eyebrow: 'CHOOSE SCHOOL',
+      schoolLabel: 'Select School',
+      schoolPlaceholder: 'Choose a School...',
+      downloadLabel: 'Download Student Credentials',
+      helperText: 'Select a Delhi CM SHRI school to download all student IDs and passwords together (2 fields only: Student ID & Password).',
+    },
+    teacherSection: {
+      titlePrefix: 'Teacher ',
+      titleAccent: 'Credentials',
+      eyebrow: 'CHOOSE SCHOOL & TEACHER',
+      schoolLabel: 'Select School',
+      schoolPlaceholder: 'Choose a School...',
+      searchLabel: 'Select Teacher (Name or Employee ID)',
+      inputPrefix: 'Teacher',
+      searchPlaceholder: 'Name or Employee ID...',
+      buttonLabel: 'Get Credentials',
+      emptyRangeHint: 'Select a School first to search teachers by Name or Employee ID.',
+      rangeHintTemplate: '{count} teachers available in {school} — pick your name or search by Employee ID.',
+    },
+  },
+
   credentials: {
     enabled: false,
     dataSource: 'mock',

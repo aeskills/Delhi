@@ -384,6 +384,42 @@ export default {
   },
 
   /* --------------------------------------------------------------------------
+   * 10a. DEDICATED /getCredentials PORTAL (optional standalone route)
+   *      When enabled: true, /getCredentials serves a self-contained Student
+   *      CSV download + Teacher lookup page with zero navigation back.
+   * ----------------------------------------------------------------------- */
+  credentialsPortal: {
+    enabled: false,
+    pageTitle: 'Get Credentials',
+    regionLabel: 'Your Region',
+    indexUrl: '', // e.g. 'data/tenants/<slug>/credentials-index.json'
+    dividerLabel: 'FOR EDUCATORS',
+    privacyNote: 'For authorized school educators only. Keep credentials secure.',
+    studentSection: {
+      titlePrefix: 'Student ',
+      titleAccent: 'Credentials',
+      eyebrow: 'CHOOSE SCHOOL',
+      schoolLabel: 'Select School',
+      schoolPlaceholder: 'Choose a School...',
+      downloadLabel: 'Download Student Credentials',
+      helperText: 'Select a school to download all student IDs and passwords together (2 fields only: Student ID & Password).',
+    },
+    teacherSection: {
+      titlePrefix: 'Teacher ',
+      titleAccent: 'Credentials',
+      eyebrow: 'CHOOSE SCHOOL & TEACHER',
+      schoolLabel: 'Select School',
+      schoolPlaceholder: 'Choose a School...',
+      searchLabel: 'Select Teacher (Name or Employee ID)',
+      inputPrefix: 'Teacher',
+      searchPlaceholder: 'Name or Employee ID...',
+      buttonLabel: 'Get Credentials',
+      emptyRangeHint: 'Select a School first to search teachers by Name or Employee ID.',
+      rangeHintTemplate: '{count} teachers available in {school} — pick your name or search by Employee ID.',
+    },
+  },
+
+  /* --------------------------------------------------------------------------
    * 10. CREDENTIALS LOOKUP SETTINGS
    *     Set enabled: false if credentials are distributed offline; the Student
    *     Login page will automatically show only the video and login steps.

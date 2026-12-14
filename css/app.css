@@ -47,7 +47,7 @@
   margin: 0 auto;
   padding: 1.75rem 2rem 3rem;
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 .view-root {
@@ -3072,5 +3072,672 @@
   }
   .step-label {
     display: none;
+  }
+}
+
+/* ==========================================================================
+   DEDICATED /getCredentials PORTAL
+   Exact replica layout in Modern Academic & Civic Blue-Teal Theme
+   (Zero navigation back to the main portal)
+   ========================================================================== */
+body.is-credentials-page {
+  padding-bottom: 0 !important;
+}
+
+body.is-credentials-page .header-nav,
+body.is-credentials-page .header-switch,
+body.is-credentials-page .menu-btn,
+body.is-credentials-page .bottom-nav,
+body.is-credentials-page #bottom-nav-root,
+body.is-credentials-page .drawer-layer,
+body.is-credentials-page .yt-callout {
+  display: none !important;
+}
+
+body.is-credentials-page .brand {
+  cursor: default;
+  pointer-events: none;
+}
+
+body.is-credentials-page .app-main {
+  padding-top: 2.25rem;
+  padding-bottom: 4.5rem;
+  z-index: 20;
+}
+
+body.is-credentials-page .minimal-footer {
+  z-index: 1;
+}
+
+.gc-page {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+.gc-loading-card,
+.gc-error-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  box-shadow: var(--shadow-panel);
+  text-align: center;
+}
+
+.gc-error-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+.gc-error-icon {
+  color: var(--color-danger);
+}
+.gc-error-title {
+  font-size: 1.35rem;
+  color: var(--color-navy);
+}
+.gc-error-text {
+  color: var(--color-text-secondary);
+  max-width: 460px;
+  font-size: 0.94rem;
+}
+
+.gc-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.gc-section-head {
+  text-align: center;
+  margin-bottom: 1.4rem;
+}
+
+.gc-section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.9rem, 3.8vw, 2.55rem);
+  font-weight: var(--fw-extrabold);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--color-navy);
+  margin: 0 0 0.65rem;
+}
+
+.gc-title-accent {
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-accent) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gc-title-underline {
+  width: 64px;
+  height: 4px;
+  margin: 0 auto;
+  border-radius: var(--radius-full);
+  background: var(--gradient-hero-border);
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.22);
+}
+
+.gc-card {
+  position: relative;
+  width: 100%;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: 1.55rem 1.85rem 1.75rem;
+  box-shadow: var(--shadow-panel);
+  overflow: visible;
+}
+
+.gc-card-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  background: var(--gradient-hero-border);
+}
+
+.gc-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.gc-card-eyebrow {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: var(--fw-bold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.gc-reset-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 34px;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-main);
+  color: var(--color-text-secondary);
+  font-family: var(--font-heading);
+  font-size: 0.81rem;
+  font-weight: var(--fw-semibold);
+  transition: var(--transition-fast);
+}
+
+.gc-reset-btn:hover {
+  border-color: var(--color-navy-border);
+  background: var(--color-navy-soft);
+  color: var(--color-navy);
+}
+
+.gc-divider {
+  border: 0;
+  border-top: 1px solid var(--color-border);
+  margin: 0.95rem 0 1.25rem;
+}
+
+.gc-dashed-divider {
+  border: 0;
+  border-top: 1px dashed #cbd5e1;
+  margin: 1.35rem 0 1.25rem;
+}
+
+.gc-field-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.gc-step-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: var(--fw-bold);
+  color: var(--color-navy);
+}
+
+.gc-step-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: var(--fw-extrabold);
+  color: #ffffff;
+  background: var(--color-accent);
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.28);
+  flex-shrink: 0;
+}
+
+.gc-req-star {
+  color: var(--color-danger);
+  font-weight: var(--fw-bold);
+}
+
+.gc-student-controls {
+  display: flex;
+  align-items: stretch;
+  gap: 0.85rem;
+}
+
+.gc-select-wrap {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.gc-select {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.7rem 2.75rem 0.7rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1.5px solid #cbd5e1;
+  background: var(--color-bg-main);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  font-size: 0.93rem;
+  font-weight: var(--fw-semibold);
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+.gc-select:hover {
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+}
+
+.gc-select:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-input-focus);
+}
+
+.gc-select.is-invalid,
+.gc-teacher-input-wrap.is-invalid {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.14);
+}
+
+.gc-select-chevron {
+  position: absolute;
+  right: 0.95rem;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: var(--color-text-secondary);
+}
+
+.gc-teacher-row {
+  display: flex;
+  align-items: stretch;
+  gap: 0.85rem;
+}
+
+.gc-teacher-combo {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.gc-teacher-input-wrap {
+  width: 100%;
+  display: flex;
+  align-items: stretch;
+  border-radius: var(--radius-md);
+  border: 1.5px solid #cbd5e1;
+  background: var(--color-bg-main);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+.gc-teacher-input-wrap:hover {
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+}
+
+.gc-teacher-input-wrap:focus-within {
+  border-color: var(--color-accent);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-input-focus);
+}
+
+.gc-teacher-prefix {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 0.95rem;
+  background: var(--color-navy-soft);
+  border-right: 1px solid #cbd5e1;
+  color: var(--color-navy);
+  font-family: var(--font-heading);
+  font-size: 0.86rem;
+  font-weight: var(--fw-bold);
+  flex-shrink: 0;
+}
+
+.gc-teacher-num-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 46px;
+  border: 0;
+  background: transparent;
+  padding: 0.65rem 0.9rem;
+  font-family: var(--font-body);
+  font-size: 0.93rem;
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-primary);
+}
+
+.gc-teacher-num-input::placeholder {
+  color: var(--color-text-placeholder);
+  font-weight: var(--fw-medium);
+}
+
+.gc-teacher-num-input:focus {
+  outline: none;
+}
+
+.gc-input-clear {
+  background: transparent;
+  border: 0;
+  min-width: 38px;
+  padding: 0 0.6rem;
+  color: var(--color-text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.gc-input-clear:hover {
+  color: var(--color-navy);
+}
+
+/* Searchable Teacher Listbox */
+.gc-teacher-listbox {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: var(--color-surface);
+  border: 1px solid #cbd5e1;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-dropdown);
+  max-height: 270px;
+  overflow-y: auto;
+  z-index: 120;
+  padding: 0.4rem;
+}
+
+.gc-teacher-listbox.is-dropup {
+  top: auto;
+  bottom: calc(100% + 6px);
+  box-shadow: 0 -10px 28px rgba(15, 23, 42, 0.14);
+}
+
+.gc-listbox-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.62rem 0.8rem;
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.gc-listbox-option:hover,
+.gc-listbox-option.is-active {
+  background: #f0fdfa;
+}
+
+.gc-listbox-option.is-selected {
+  background: var(--color-navy-soft);
+}
+
+.gc-listbox-name {
+  font-size: 0.9rem;
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-primary);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gc-listbox-name mark,
+.gc-listbox-emp mark {
+  background: #fef3c7;
+  color: #92400e;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+.gc-listbox-emp {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: var(--fw-bold);
+  color: var(--color-navy);
+  background: var(--color-navy-soft);
+  border: 1px solid var(--color-navy-border);
+  padding: 0.16rem 0.52rem;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.gc-listbox-empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 0.85rem;
+  font-size: 0.88rem;
+  color: var(--color-text-secondary);
+}
+
+.gc-listbox-footer {
+  padding: 0.48rem 0.75rem;
+  font-size: 0.76rem;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+  margin-top: 0.25rem;
+  text-align: center;
+}
+
+/* Warm Marigold Primary Action Buttons */
+.gc-action-btn {
+  flex-shrink: 0;
+  min-height: 48px;
+  padding: 0.7rem 1.45rem;
+  border: 0;
+  border-radius: var(--radius-full);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: var(--fw-bold);
+  color: #ffffff;
+  background: linear-gradient(135deg, #d97706 0%, #b45309 100%);
+  opacity: 0.74;
+  box-shadow: var(--shadow-sm);
+  text-shadow: 0 1px 1px rgba(120, 53, 15, 0.25);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), opacity var(--transition-fast), background var(--transition-fast);
+}
+
+.gc-action-btn.is-ready {
+  opacity: 1;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-hover) 100%);
+  box-shadow: var(--shadow-btn-primary);
+}
+
+.gc-action-btn:hover {
+  opacity: 1;
+  background: var(--color-primary-hover);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-btn-primary-hover);
+}
+
+.gc-action-btn:active {
+  transform: translateY(0);
+}
+
+.gc-helper-text {
+  font-size: 0.84rem;
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+  margin-top: 0.1rem;
+}
+
+.gc-ready-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+  color: var(--color-accent-ink);
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-full);
+  font-size: 0.81rem;
+}
+
+.gc-inline-error {
+  display: flex;
+  align-items: center;
+  gap: 0.48rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  color: var(--color-danger-ink);
+  font-size: 0.84rem;
+  font-weight: var(--fw-semibold);
+}
+
+.gc-section-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.75rem 0 1.2rem;
+}
+
+.gc-divider-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, #cbd5e1 50%, transparent 100%);
+}
+
+.gc-educator-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.95rem;
+  border-radius: var(--radius-full);
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-accent-border);
+  color: var(--color-accent-ink);
+  font-family: var(--font-heading);
+  font-size: 0.74rem;
+  font-weight: var(--fw-extrabold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: var(--shadow-badge);
+}
+
+/* Teacher Credentials Modal Overrides */
+.gc-teacher-modal .modal-close-btn {
+  background: var(--color-surface-sunken);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  color: var(--color-text-secondary);
+  font-size: 1.45rem;
+}
+
+.gc-teacher-modal .modal-close-btn:hover {
+  background: var(--color-navy-soft);
+  border-color: var(--color-navy-border);
+  color: var(--color-navy);
+}
+
+.gc-teacher-modal .credential-display {
+  flex: 1 1 140px;
+}
+
+.gc-modal-actions {
+  display: flex;
+  margin-top: 0.65rem;
+}
+
+.gc-modal-actions .btn {
+  width: 100%;
+  justify-content: center;
+  min-height: 46px;
+  font-family: var(--font-heading);
+  font-size: 0.94rem;
+  font-weight: var(--fw-bold);
+}
+
+@media (max-width: 768px) {
+  body.is-credentials-page .app-main {
+    padding-top: 1.65rem;
+    padding-bottom: 2.5rem;
+  }
+  .gc-card {
+    padding: 1.35rem 1.25rem 1.45rem;
+  }
+  .gc-student-controls {
+    flex-direction: column;
+  }
+  .gc-download-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .gc-teacher-row {
+    flex-direction: column;
+  }
+  .gc-get-creds-btn {
+    width: 100%;
+  }
+  .gc-section-title {
+    font-size: 1.75rem;
+  }
+  .gc-card {
+    padding: 1.2rem 1rem 1.35rem;
+    border-radius: var(--radius-lg);
+  }
+  .gc-card-bar {
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  }
+  .gc-section-divider {
+    margin: 1.35rem 0 0.95rem;
+  }
+  .gc-listbox-option {
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .gc-teacher-modal .modal-header {
+    margin-bottom: 0.85rem;
+  }
+  .gc-teacher-modal .credentials-modal-body {
+    gap: 0.85rem;
+  }
+  .gc-teacher-modal .student-name-banner,
+  .gc-teacher-modal .privacy-note {
+    padding: 0.65rem 0.85rem;
+  }
+  .gc-teacher-modal .credential-display {
+    flex: 1 1 100%;
+    font-size: 0.92rem;
+    min-height: 42px;
+  }
+  .gc-teacher-modal .credential-row .btn {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  body.is-credentials-page .header-container {
+    padding-top: 0.35rem;
+    padding-bottom: 0.35rem;
+  }
+  .gc-teacher-prefix {
+    padding: 0 0.72rem;
+    font-size: 0.82rem;
+  }
+  .gc-teacher-num-input {
+    padding: 0.65rem 0.72rem;
+    font-size: 0.88rem;
   }
 }

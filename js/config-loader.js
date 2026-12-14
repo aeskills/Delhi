@@ -351,6 +351,7 @@ export function getPageTitle(config = getConfig(), path = '/') {
     '/educator/login': secEducator?.items?.login?.label || config.educator?.login?.title || 'Teacher Login',
     '/educator/cpd': secEducator?.items?.cpd?.label || config.educator?.cpd?.title || 'Teacher Training / CPD',
     '/educator/app': secEducator?.items?.app?.label || 'Download the App',
+    '/getCredentials': config.credentialsPortal?.pageTitle || 'Get Credentials',
     '*': config.notFound?.title || 'Page Not Found',
   };
 

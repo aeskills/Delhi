@@ -61,12 +61,15 @@ async function initApp() {
     .addRoute('/educator/login', () => import('./views/educatorLogin.js'))
     .addRoute('/educator/cpd', () => import('./views/educatorCpd.js'))
     .addRoute('/educator/app', () => import('./views/appDownload.js'))
+    .addRoute('/getCredentials', () => import('./views/getCredentials.js'))
     .addRoute('*', () => import('./views/notFound.js'));
 
   router.start();
 
-  // Promote configured YouTube channel on arrival / page reload
-  showYoutubeArrivalPromo(config, { delayMs: 450 });
+  // Promote configured YouTube channel on arrival / page reload (disabled on dedicated /getCredentials page)
+  if (router.parseHash().path !== '/getCredentials') {
+    showYoutubeArrivalPromo(config, { delayMs: 450 });
+  }
 }
 
 if (document.readyState === 'loading') {

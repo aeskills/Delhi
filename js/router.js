@@ -57,6 +57,9 @@ export class Router {
       return { rawPath: def, path: def, anchor: null };
     }
     if (!pathPart.startsWith('/')) pathPart = `/${pathPart}`;
+    if (pathPart.toLowerCase() === '/getcredentials') {
+      return { rawPath: '/getCredentials', path: '/getCredentials', anchor: null };
+    }
 
     if (SECTION_MAP[pathPart]) {
       return {
@@ -96,6 +99,12 @@ export class Router {
       }
     }
 
+    // Guard dedicated /getCredentials route by tenant configuration
+    if (path === '/getCredentials' && this.config.credentialsPortal?.enabled !== true) {
+      this.navigate('/404', { replace: true });
+      return;
+    }
+
     // Already on the target scrollable page and just scrolling to an in-page section
     if (path === this.currentPath && anchor) {
       const targetEl = document.getElementById(anchor);
@@ -126,13 +135,15 @@ export class Router {
     }
     if (!loader) return;
 
-    const section = matchedPath.startsWith('/educator')
-      ? 'educator'
-      : matchedPath.startsWith('/student')
-        ? 'student'
-        : getFirstEnabledRoute(this.config).startsWith('/educator')
-          ? 'educator'
-          : 'student';
+    const section = matchedPath === '/getCredentials'
+      ? 'credentials'
+      : matchedPath.startsWith('/educator')
+        ? 'educator'
+        : matchedPath.startsWith('/student')
+          ? 'student'
+          : getFirstEnabledRoute(this.config).startsWith('/educator')
+            ? 'educator'
+            : 'student';
 
     const pageTitle = getPageTitle(this.config, matchedPath === '*' ? '*' : rawPath);
     const appName = this.config.brand?.appName || 'Adobe Express for Education';
