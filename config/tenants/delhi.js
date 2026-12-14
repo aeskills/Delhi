@@ -169,8 +169,7 @@ export default {
         titleHighlight: 'DCAIS Certificate',
         subtitle: 'Hello, young creators of Delhi! Delhi is full of stories: our parks, markets, metro, neighbourhoods and people. Complete all three Adobe Express activities, add each creation link in its activity box, and submit to download your certificate.',
         statusPill: '📅 Valid: 5 December – 31 December',
-        /* Paste your deployed Google Apps Script Web App (/exec) URL here to save responses into Google Sheets */
-        submissionEndpoint: '',
+        submissionEndpoint: 'https://script.google.com/macros/s/AKfycby2g4mazme2Vt42fhrnMl_SPNSDOMkDhzwLPlciNkB-4KdLURfa1t76V_NIjYaaFoAR/exec',
         allowedLinkPrefixes: [
           'https://go.adobe.com/',
           'https://express.adobe.com/',
